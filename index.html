@@ -272,6 +272,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
       <a href="#about">About</a>
       <a href="#software">Software</a>
       <a href="#contributions">Contributions</a>
+      <a href="#papers">Papers</a>
       <a href="#speaking">Speaking</a>
       <a href="#service">Reviewing</a>
       <a href="#cite">Cite</a>
@@ -399,11 +400,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
   <div>
     <h2>Open-source contributions</h2>
     <div class="stats">
-      <div class="stat hi"><div class="n">16</div><div class="k">pull requests merged</div></div>
-      <div class="stat"><div class="n">67</div><div class="k">pull requests opened</div></div>
+      <div class="stat hi"><div class="n">20</div><div class="k">pull requests merged</div></div>
+      <div class="stat"><div class="n">77</div><div class="k">pull requests opened</div></div>
       <div class="stat"><div class="n">13</div><div class="k">projects</div></div>
     </div>
-    <p class="summary"><strong>16 merged · 67 opened</strong> across AWS, HashiCorp, CNCF, Anchore, Mend and Palo Alto Networks projects.</p>
+    <p class="summary"><strong>20 merged · 77 opened</strong> across AWS, HashiCorp, CNCF, Anchore, Mend and Palo Alto Networks projects.</p>
 
     <h3 class="subh">Merged</h3>
     <ol class="prs">
@@ -487,36 +488,67 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
         <div class="pr-desc">Adds EC2 launch templates as their own resource, so policies can filter templates by tag and add or remove tags on them.</div>
         <div class="pr-date">22 Dec 2026</div>
       </li>
+      <li>
+        <div class="pr-head"><span class="org">AWS</span><a class="repo" href="https://github.com/aws-cloudformation/cfn-lint/pull/4795">cfn-lint <span class="num">#4795</span></a><span class="merged">merged</span></div>
+        <div class="pr-desc">EventBridge rules that target an unsupported service, such as an IAM role, passed lint and then failed to deploy; the new rule E3730 reports them.</div>
+        <div class="pr-date">30 Dec 2026</div>
+      </li>
+      <li>
+        <div class="pr-head"><span class="org">AWS</span><a class="repo" href="https://github.com/aws-cloudformation/cfn-lint/pull/4794">cfn-lint <span class="num">#4794</span></a><span class="merged">merged</span></div>
+        <div class="pr-desc">Parameter values that a template's own <code>Rules</code> would reject were still reported as problems; those false positives are gone.</div>
+        <div class="pr-date">30 Dec 2026</div>
+      </li>
+      <li>
+        <div class="pr-head"><span class="org">AWS</span><a class="repo" href="https://github.com/aws-cloudformation/cfn-lint/pull/5092">cfn-lint <span class="num">#5092</span></a><span class="merged">merged</span></div>
+        <div class="pr-desc">FIFO SQS event sources using Lambda provisioned mode can have a BatchSize of up to 10,000; E3705 still capped them at 10.</div>
+        <div class="pr-date">30 Dec 2026</div>
+      </li>
+      <li>
+        <div class="pr-head"><span class="org">AWS</span><a class="repo" href="https://github.com/aws-cloudformation/cfn-lint/pull/4921">cfn-lint <span class="num">#4921</span></a><span class="merged">merged</span></div>
+        <div class="pr-desc">AWS allows at most 10 notification rules for one pipeline, build project or repository; the new rule E3731 reports templates that go over the limit before they fail to deploy.</div>
+        <div class="pr-date">30 Dec 2026</div>
+      </li>
     </ol>
 
     <h3 class="subh">Under review</h3>
     <div class="open">
-      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Ahashicorp%2Fterraform-provider-aws"><span class="o-name"><span class="org">HashiCorp</span><span class="o-repo">hashicorp/<wbr>terraform-provider-aws</span><span class="o-note">incl. new aws_ecs_gateway resources</span></span><span class="o-n">21</span></a>
-      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aaws%2Faws-cdk"><span class="o-name"><span class="org">AWS</span><span class="o-repo">aws/<wbr>aws-cdk</span><span class="o-note">incl. two maintainer-invited CodePipeline features</span></span><span class="o-n">18</span></a>
-      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aaws-cloudformation%2Fcfn-lint"><span class="o-name"><span class="org">AWS</span><span class="o-repo">aws-cloudformation/<wbr>cfn-lint</span><span class="o-note">incl. three new rules</span></span><span class="o-n">5</span></a>
+      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Ahashicorp%2Fterraform-provider-aws"><span class="o-name"><span class="org">HashiCorp</span><span class="o-repo">hashicorp/<wbr>terraform-provider-aws</span><span class="o-note">incl. new aws_ecs_gateway resources</span></span><span class="o-n">27</span></a>
+      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aaws%2Faws-cdk"><span class="o-name"><span class="org">AWS</span><span class="o-repo">aws/<wbr>aws-cdk</span><span class="o-note">incl. two maintainer-invited CodePipeline features</span></span><span class="o-n">20</span></a>
+      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aaws-cloudformation%2Fcfn-lint"><span class="o-name"><span class="org">AWS</span><span class="o-repo">aws-cloudformation/<wbr>cfn-lint</span><span class="o-note">a new rule for missing invoke permissions</span></span><span class="o-n">1</span></a>
       <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Abridgecrewio%2Fcheckov"><span class="o-name"><span class="org">Palo Alto Networks</span><span class="o-repo">bridgecrewio/<wbr>checkov</span></span><span class="o-n">2</span></a>
       <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aopen-policy-agent%2Fconftest"><span class="o-name"><span class="org">CNCF</span><span class="o-repo">open-policy-agent/<wbr>conftest</span></span><span class="o-n">1</span></a>
       <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aawslabs%2Fmcp"><span class="o-name"><span class="org">AWS</span><span class="o-repo">awslabs/<wbr>mcp</span></span><span class="o-n">1</span></a>
       <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Aaws%2Faws-sam-cli"><span class="o-name"><span class="org">AWS</span><span class="o-repo">aws/<wbr>aws-sam-cli</span></span><span class="o-n">1</span></a>
+      <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3Acloud-custodian%2Fcloud-custodian"><span class="o-name"><span class="org">CNCF</span><span class="o-repo">cloud-custodian/<wbr>cloud-custodian</span></span><span class="o-n">1</span></a>
       <a href="https://github.com/pulls?q=is%3Apr+author%3Amoneytool+repo%3AKilo-Org%2Fkilocode"><span class="o-name"><span class="org">Kilo</span><span class="o-repo">Kilo-Org/<wbr>kilocode</span></span><span class="o-n">1</span></a>
     </div>
     <p class="foot-note">Counts are open pull requests per repository; each links to the live list on GitHub.</p>
   </div>
 </section>
 
+<section id="papers">
+  <div class="label"><b>Papers</b>1 accepted</div>
+  <div>
+    <h2>Papers</h2>
+    <ul class="list">
+      <li>
+        <div class="ptitle">Poisoned Policy: A Labeled Corpus and Harness for Measuring What AI-Agent Infrastructure Guardrails Trust</div>
+        <div class="pmeta">Vamshidher Reddy Jannapu Reddy. Accepted at AGENTVERIFY 2027, the International Workshop on Infrastructure for Trustworthy Software Agents, co-located with ICSE 2027. To appear. <a href="https://agentverify2027.github.io/">Workshop page</a></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
 <section id="speaking">
-  <div class="label"><b>Speaking</b>1 upcoming, 2 past</div>
+  <div class="label"><b>Speaking</b>3 past</div>
   <div>
     <h2>Speaking</h2>
-    <h3 class="subh">Upcoming</h3>
+    <h3 class="subh">Past</h3>
     <ul class="list">
       <li>
         <div class="ptitle">Talk on chaos engineering for agent policy</div>
-        <div class="pmeta">Conf42 Chaos Engineering 2026. Thursday 3 December 2026. Online.</div>
+        <div class="pmeta">Conf42 Chaos Engineering 2026. Thursday 3 December 2026. Online. <a href="https://www.youtube.com/watch?v=EacKUBZVA-U">Recording</a></div>
       </li>
-    </ul>
-    <h3 class="subh">Past</h3>
-    <ul class="list">
       <li>
         <div class="ptitle">Provenance Is Not Authority: Measuring How Much Poisoned Policy an AI-Agent Guardrail Acts On</div>
         <div class="pmeta">AI Agents Conference 2026. Tuesday 1 December 2026. Live, online. <a href="https://www.youtube.com/watch?v=kIT2gwoHGPM&amp;t=5160s">Recording</a> · <a href="https://aiagentsconference.live/">Conference page</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7533530880305168385/">Organiser's note after the talk</a></div>
@@ -577,7 +609,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 <footer>
   <div class="wrap">
     <span>Vamshidher Reddy Jannapu Reddy · Austin, Texas · ORCID <a href="https://orcid.org/0009-0005-1167-2026">0009-0005-1167-2026</a> · <a href="press.html">Press</a></span>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
   </div>
 </footer>
 
